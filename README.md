@@ -2,6 +2,8 @@
 
 A Chrome extension that shows YouTube-style feedback when you change speed, skip, or adjust volume on a Twitch VOD.
 
+**[Download for Chrome (.zip)](https://github.com/alwin630/twitch-vod-indicators/releases/latest/download/twitch-vod-indicators.zip)** · [Installation instructions](#install) · [Release notes](https://github.com/alwin630/twitch-vod-indicators/releases/latest)
+
 ## Screenshots
 
 | Playback speed | Volume |
@@ -14,12 +16,12 @@ Captured on [NASA’s Twitch broadcast of the Roman Space Telescope’s first im
 
 ## Install
 
-1. Clone this repository or download and unzip it.
-2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and choose the folder containing `manifest.json`.
-4. Refresh any open Twitch VOD tabs.
+1. [Download the latest ZIP](https://github.com/alwin630/twitch-vod-indicators/releases/latest/download/twitch-vod-indicators.zip) and extract it to a folder you’ll keep on your computer.
+2. Open `chrome://extensions` in Chrome and turn on **Developer mode**.
+3. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
+4. Refresh any open Twitch tabs and try **Shift + .** on a VOD.
 
-After updating the files, click **Reload** on the extension card and refresh Twitch.
+**Updating:** Extract the new ZIP into the same folder, replacing the old files. Click **Reload** on the extension card at `chrome://extensions` and refresh Twitch.
 
 ## Controls
 
